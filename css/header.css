@@ -1,0 +1,142 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #111;
+    background-color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000;
+    color: #fff;
+    padding: 8px 16px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* =====================
+       HEADER
+    ====================== */
+.header {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: relative; /* reference */
+    z-index: 10;
+    padding: 10px 0;
+}
+
+.header__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.header__logo {
+    width: 150px;
+    position: relative;
+}
+
+.header__logo-img {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 15px;                 /* header ke center */
+    transform: translateY(-50%); /* half upar + half niche */
+}
+.header__cta {
+  display: flex;
+  align-items: center;
+}
+
+/* Combined button */
+.header__register {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border-radius: 8px;
+  border: 2px solid #0b0b2e;
+  background: transparent;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Left dark icon box */
+.header__register-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #1b0c3f, #3b147a);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* Right text area */
+.header__register-text {
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #0b0b2e;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  height: 48px;
+}
+
+/* Hover + focus */
+.header__register:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.header__register:focus-visible {
+  outline: 3px solid #ffd54f;
+  outline-offset: 3px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .header__register-text {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+}
